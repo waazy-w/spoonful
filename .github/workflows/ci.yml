@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Files are valid
+        run: |
+          for f in js/*.js sw.js tests/*.js; do node --check "$f"; done
+          jq empty manifest.webmanifest package.json
+      - name: Unit tests
+        run: npm test
+
+  browser:
+    # The test opens Chrome at its Windows path, which this runner has.
+    runs-on: windows-2025
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install the versions named in the test
+        run: npm install --no-save --no-package-lock --no-audit --no-fund puppeteer-core@23.11.1 axe-core@4.10.2
+      # The script only prints accessibility and console problems, so check what it printed too.
+      - name: Browser and accessibility test
+        run: |
+          mkdir -p "$RUNNER_TEMP/shots"
+          node tests/e2e.browser.js . "$(cygpath -m "$RUNNER_TEMP/shots")" | tee "$RUNNER_TEMP/e2e.log"
+          grep -q '^\[axe .*violations: 0' "$RUNNER_TEMP/e2e.log"
+          ! grep '^\[axe .*violations: [1-9]' "$RUNNER_TEMP/e2e.log" || exit 1
+          grep -qx 'horizontal overflow on mobile: false' "$RUNNER_TEMP/e2e.log"
+          grep -qx 'ERRORS: none' "$RUNNER_TEMP/e2e.log"
