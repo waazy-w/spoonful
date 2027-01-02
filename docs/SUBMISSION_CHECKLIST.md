@@ -5,8 +5,8 @@
 ## Required by the hackathon
 - [ ] Registered on taskforge.devpost.com (it's student-only, so have your student status ready)
 - [ ] **Working original prototype**: done (this repo)
-- [x] **Code**: https://github.com/waazy-w/spoonful (public, 6 commits, README with run instructions)
-- [x] **Live demo**: https://waazy-w.github.io/spoonful/ (verified: loads, plans, works offline, no errors)
+- [x] **Code**: https://github.com/imwaazy/spoonful (public, 6 commits, README with run instructions)
+- [x] **Live demo**: https://imwaazy.github.io/spoonful/ (verified: loads, plans, works offline, no errors)
 - [x] **Demo video**: `docs/spoonful-demo.mp4` (2:19, narrated, captions burned in)
 - [ ] Upload it to YouTube (unlisted is fine), add `docs/spoonful-demo.srt` as subtitles, and paste the link into Devpost
 - [ ] **Project story**: paste from `docs/DEVPOST_SUBMISSION.md` and fill every `[BRACKET]`

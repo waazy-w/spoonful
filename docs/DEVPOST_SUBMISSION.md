@@ -11,8 +11,8 @@
 **Built with (tags):** `javascript` `html5` `css3` `pwa` `service-worker` `localstorage` `web-speech-api` `node.js` `axe-core` `accessibility`
 
 **Links:**
-- Try it: https://waazy-w.github.io/spoonful/
-- Code: https://github.com/waazy-w/spoonful
+- Try it: https://imwaazy.github.io/spoonful/
+- Code: https://github.com/imwaazy/spoonful
 - Video: `[paste your YouTube link after uploading docs/spoonful-demo.mp4 + docs/spoonful-demo.srt captions]`
 
 **Image gallery (in this order):** `docs/screenshots/1-low-energy-day.png`, `2-great-day.png`, `3-break-it-down.png`, `4-focus-mode.png`, `5-high-contrast-large-text.png`, `6-mobile.png`
@@ -109,4 +109,4 @@ Disabled and chronically ill people already have a language for this: **spoon th
 
 ## Team
 
-- **Saaz**: idea, design, development and testing (GitHub: [waazy-w](https://github.com/waazy-w))
+- **Saaz**: idea, design, development and testing (GitHub: [imwaazy](https://github.com/imwaazy))

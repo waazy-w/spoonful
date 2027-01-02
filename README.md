@@ -5,7 +5,7 @@ Tell it how many "spoons" you have today. It plans what fits, holds one spoon in
 
 > Built for the [Taskforge](https://taskforge.devpost.com/) hackathon (Oct 2026).
 
-**▶ Live app:** https://waazy-w.github.io/spoonful/ · **🎬 Demo video:** [docs/spoonful-demo.mp4](docs/spoonful-demo.mp4) (2:19, captioned)
+**▶ Live app:** https://imwaazy.github.io/spoonful/ · **🎬 Demo video:** [docs/spoonful-demo.mp4](docs/spoonful-demo.mp4) (2:19, captioned)
 
 ![Low-energy day plan](docs/screenshots/1-low-energy-day.png)
 
@@ -83,7 +83,7 @@ tests/              unit tests + browser e2e/accessibility test
 
 ## Team
 
-- **Saaz**: idea, design, development and testing (GitHub: [waazy-w](https://github.com/waazy-w))
+- **Saaz**: idea, design, development and testing (GitHub: [imwaazy](https://github.com/imwaazy))
 
 ## License
 
