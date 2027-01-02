@@ -114,7 +114,7 @@ const OVERLAY_CSS = `
     },
     outro: async () => {
       await page.evaluate(() => document.getElementById('v-term').remove());
-      await card('<h1>Spoonful</h1><p>Plan by energy, not by hours.</p><p style="font-size:30px;margin-top:20px">waazy-w.github.io/spoonful</p><small>github.com/waazy-w/spoonful</small>');
+      await card('<h1>Spoonful</h1><p>Plan by energy, not by hours.</p><p style="font-size:30px;margin-top:20px">imwaazy.github.io/spoonful</p><small>github.com/imwaazy/spoonful</small>');
     }
   };
 

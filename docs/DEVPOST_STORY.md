@@ -1,7 +1,7 @@
 ## Try it
 
-- **Live app:** https://waazy-w.github.io/spoonful/ (click "Try it with example tasks")
-- **Code:** https://github.com/waazy-w/spoonful
+- **Live app:** https://imwaazy.github.io/spoonful/ (click "Try it with example tasks")
+- **Code:** https://github.com/imwaazy/spoonful
 
 ## Inspiration
 
@@ -91,4 +91,4 @@ Disabled and chronically ill people already have a language for this: **spoon th
 
 ## Team
 
-- **Saaz**: idea, design, development and testing (GitHub: [waazy-w](https://github.com/waazy-w))
+- **Saaz**: idea, design, development and testing (GitHub: [imwaazy](https://github.com/imwaazy))

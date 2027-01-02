@@ -17,6 +17,6 @@ Tips: smile while you talk (it changes your voice), pause for a beat between sce
 | 1:25 | Focus mode, one task in big text | "Focus mode shows one thing at a time. Done, not now, or too big. It can read each step aloud, and the gentle timer counts up, never down." |
 | 1:38 | Settings: text gets bigger, then dark and high contrast | "Accessibility is built in: larger text, dyslexia-friendly spacing, high contrast, dark mode, and full keyboard support. Our automated accessibility check finds zero violations." |
 | 1:54 | Black terminal with green test results | "Under the hood, the planner is a pure, tested engine: sixteen unit tests plus a browser accessibility test. No server, no account, and it works offline. Your health data stays on your device." |
-| 2:10 | Green closing card with the web address | "Spoonful. Plan by energy, not by hours. Try it at waazy-w dot github dot io slash spoonful. Thanks for watching!" |
+| 2:10 | Green closing card with the web address | "Spoonful. Plan by energy, not by hours. Try it at imwaazy dot github dot io slash spoonful. Thanks for watching!" |
 
 When you're done, upload your version to YouTube in place of the computer-voice one. The captions file `docs/spoonful-demo.srt` matches the narrated video, not your recording, so let YouTube auto-caption yours instead (then fix any mistakes in YouTube Studio → Subtitles).

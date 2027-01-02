@@ -120,4 +120,4 @@ Spoonful. Plan by energy, not by hours.
 
 31
 00:02:15,495 --> 00:02:20,072
-Try it: waazy-w.github.io/spoonful
+Try it: imwaazy.github.io/spoonful
