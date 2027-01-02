@@ -15,6 +15,6 @@
   "cap":["Accessibility is built in:","larger text, dyslexia-friendly spacing, high contrast, dark mode,","and full keyboard support.","Our automated WCAG 2.1 AA audit finds zero violations."]},
  {"id":"tech","say":"Under the hood, the planner is a pure, tested engine, with sixteen unit tests and a browser accessibility test. No server. No account. And it works offline. Your health data stays on your device.",
   "cap":["Under the hood, the planner is a pure, tested engine:","16 unit tests plus a browser accessibility test.","No server. No account. It works offline.","Your health data stays on your device."]},
- {"id":"outro","say":"Spoonful. Plan by energy, not by hours. Try it at waazy w dot github dot io, slash spoonful.",
+ {"id":"outro","say":"Spoonful. Plan by energy, not by hours. Try it at imwaazy dot github dot io, slash spoonful.",
   "cap":["Spoonful. Plan by energy, not by hours.","Try it: imwaazy.github.io/spoonful"]}
 ]
